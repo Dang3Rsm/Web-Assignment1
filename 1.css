@@ -1,0 +1,21 @@
+p.green{
+    color: green;
+}
+
+p.blue{
+    color: blue;
+
+}
+
+h1 {
+    font-weight: bold;
+    font-style: italic;
+    font-size: 24pt;
+}
+
+div{
+    margin: 4em;
+    padding: 5em;
+    border: outset;
+    border-color: red;
+}
